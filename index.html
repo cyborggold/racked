@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Racked! Roguelike Billiards | Heavy Gauge Software</title>
+  <style>
+    :root {
+      --bg: #0f1714;
+      --card: #16231e;
+      --border: #2a4036;
+      --text: #e8efe9;
+      --muted: #a6b8ae;
+      --brass: #d4a64a;
+      --emerald: #2f8f65;
+      --emerald-hover: #3ca879;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      background: radial-gradient(circle at top, #1b362b 0%, var(--bg) 60%);
+      color: var(--text);
+    }
+    main {
+      width: 100%;
+      max-width: 660px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 40px 34px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+    .eyebrow {
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brass);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2.1rem;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+    p {
+      margin: 0 0 20px;
+      color: var(--muted);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #f3e4bd;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 26px 0 8px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--emerald);
+      color: #ffffff;
+      border: 1px solid var(--emerald);
+    }
+    .btn-primary:hover {
+      background: var(--emerald-hover);
+      border-color: var(--emerald-hover);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--brass);
+      border: 1px solid var(--brass);
+    }
+    .btn-secondary:hover {
+      background: rgba(212, 166, 74, 0.12);
+    }
+    footer {
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      main { padding: 28px 22px; }
+      h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Heavy Gauge Software</div>
+    <h1>Racked! Roguelike Billiards</h1>
+    <p>Deterministic 8-ball pool with roguelike ball abilities, modular cues, distinct venues, trickshot puzzles, and classic Traditional 8-Ball mode. Android package ID: <code>com.racked.game</code>.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="privacy-policy.html">Privacy Policy</a>
+      <a class="btn btn-secondary" href="https://github.com/cyborggold/racked/issues">Support &amp; Issues</a>
+    </div>
+    <footer>
+      &copy; 2026 Heavy Gauge Software. Official public pages for Racked! Roguelike Billiards.
+    </footer>
+  </main>
+</body>
+</html>
