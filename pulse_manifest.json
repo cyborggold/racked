@@ -1,0 +1,40 @@
+{
+  "id": "pulse_2027_01_beta_launch",
+  "title": "BETA PLAYER CHECK-IN",
+  "subtitle": "Quick 3-question check-in to shape our next update. Earn +1 Box Key!",
+  "rewardKeys": 1,
+  "minMatches": 3,
+  "expiresUtc": "2027-02-28T23:59:59Z",
+  "questions": [
+    {
+      "id": "jukebox_demand",
+      "prompt": "Would you like more background music tracks and an in-game Jukebox unlocked via Chips?",
+      "options": [
+        "Yes, love more tracks!",
+        "Maybe, 3 tracks is fine",
+        "No, I play muted",
+        "Let me pick per venue"
+      ]
+    },
+    {
+      "id": "match_mode_pref",
+      "prompt": "Which way do you most want to play against other players?",
+      "options": [
+        "Live real-time PvP",
+        "Turn-based (async)",
+        "Both equally",
+        "Mostly solo vs AI"
+      ]
+    },
+    {
+      "id": "biggest_upgrade",
+      "prompt": "What should we add next?",
+      "options": [
+        "More special balls",
+        "More cue sticks & sets",
+        "More trickshot puzzles",
+        "9-Ball mode"
+      ]
+    }
+  ]
+}
