@@ -36,4 +36,4 @@ Racked! is not directed to children under 13 and does not knowingly collect pers
 As Racked! adds features (such as accounts, cloud saves, or future monetization options), this policy may be updated. Any changes will be posted at this URL with an updated "Last Updated" date.
 
 ## 8. Contact & Data Deletion Requests
-To ask questions about this policy or request deletion of your anonymous survey responses or guest multiplayer record, contact Heavy Gauge Software via GitHub Issues at https://github.com/cyborggold/racked/issues (a dedicated support email will be added here prior to Google Play launch).
+To ask questions about this policy or request deletion of your anonymous survey responses or guest multiplayer record, contact Heavy Gauge Software at **heavy.gauge.software@gmail.com** (or via GitHub Issues at https://github.com/cyborggold/racked/issues).
